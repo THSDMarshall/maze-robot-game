@@ -24,7 +24,7 @@ const Maze: React.FC<MazeProps> = ({ level, robotPosition, collectedKeys }) => {
   const getCellBackground = (cell: CellType, row: number, col: number): string => {
     // Robot position takes precedence
     if (row === robotPosition.row && col === robotPosition.col) {
-      return 'bg-blue-500';
+      return '#221d33';
     }
   
     switch (cell) {
@@ -67,16 +67,11 @@ const Maze: React.FC<MazeProps> = ({ level, robotPosition, collectedKeys }) => {
           className="w-full h-full flex items-center justify-center transform transition-transform duration-200"
           style={{ transform: `rotate(${rotationDegrees}deg)` }}
         >
-          <svg 
-            xmlns="http://www.w3.org/2000/svg" 
-            viewBox="0 0 24 24" 
-            fill="none" 
-            stroke="currentColor" 
-            strokeWidth="2" 
-            strokeLinecap="round" 
-            strokeLinejoin="round" 
-            className="text-white w-3/4 h-3/4"
-          >
+          <img
+            src={`${import.meta.env.BASE_URL}robot.png`}
+            alt="Robot"
+            className="w-3/4 h-3/4 object-contain"
+          />
             <rect x="3" y="11" width="18" height="10" rx="2" />
             <circle cx="12" cy="5" r="2" />
             <path d="M12 7v4" />
