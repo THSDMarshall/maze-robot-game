@@ -77,7 +77,7 @@ const Maze: React.FC<MazeProps> = ({ level, robotPosition, collectedKeys }) => {
             <path d="M12 7v4" />
             <line x1="8" y1="16" x2="8" y2="16" />
             <line x1="16" y1="16" x2="16" y2="16" />
-          </svg>
+          
         </div>
       );
     }
